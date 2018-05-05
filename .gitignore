@@ -1,3 +1,5 @@
 .gitignore
 
+/jaca/nbproject/private/
+/jaca/build/
 /nbproject/private/
